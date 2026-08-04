@@ -2,19 +2,44 @@
 
 一个面向 Codex 的插画 Skill：把中文文章、帖子、方法论和短视频内容，转换成由「花卷」主演的纯白极简手绘插图、怪诞隐喻图、故事板与动画友好素材。
 
-> 仓库名沿用 `ian-xiaohei-illustrations`，用于兼容已有调用。实际画面不再生成旧“小黑”角色，核心角色始终是花卷。
+> Skill 调用名为 `ian-huajuan-illustrations`，核心角色始终是花卷。
 
 ## 效果预览
 
-效果图正在整理，稍后补充。
+### 把抽象工作流变成可见动作
 
-<!--
-补图时优先使用独立成图，不使用联系表。建议保留 3–6 张，覆盖：
-1. 正文单图（16:9）
-2. 输入与输出 / 路径阻塞等怪诞隐喻
-3. 视频关键帧或连续场景（9:16）
-图片统一放入 examples/，并为每张图补一句用途说明。
--->
+![花卷在书页上串联工作流拼图](examples/01-workflow-puzzle-book.png)
+
+花卷把散落的能力模块逐一串起来，让系统工作流变成可理解的物理动作。
+
+### 技术概念与系统结构
+
+<table>
+  <tr>
+    <td width="50%">
+      <img src="examples/02-api-routing-switch.png" alt="花卷切换统一 API 接口路由">
+      <br>
+      <sub><b>统一接口：</b>用轨道、扳杆和车厢表现配置切换与 API 路由。</sub>
+    </td>
+    <td width="50%">
+      <img src="examples/03-agent-memory-model.png" alt="花卷操作运行、状态、上下文与记忆系统">
+      <br>
+      <sub><b>Agent 状态模型：</b>区分运行、状态、上下文与跨会话记忆。</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <img src="examples/04-structured-output-validation.png" alt="花卷使用 Pydantic 校验结构化输出">
+      <br>
+      <sub><b>结构化输出：</b>把 Schema、Pydantic 校验和业务校验画成连续生产线。</sub>
+    </td>
+    <td width="50%">
+      <img src="examples/05-langchain-migration.png" alt="花卷搬运 LangChain 新旧版本接口">
+      <br>
+      <sub><b>版本迁移：</b>用搬运、断桥与逐项验证表现迁移风险。</sub>
+    </td>
+  </tr>
+</table>
 
 ## 它能做什么
 
@@ -45,13 +70,13 @@
 将整个仓库放入 Codex 的 Skills 目录：
 
 ```text
-~/.codex/skills/ian-xiaohei-illustrations/
+~/.codex/skills/ian-huajuan-illustrations/
 ```
 
 安装后至少应保留以下结构：
 
 ```text
-ian-xiaohei-illustrations/
+ian-huajuan-illustrations/
 ├── SKILL.md
 ├── agents/
 │   └── openai.yaml
@@ -73,17 +98,17 @@ ian-xiaohei-illustrations/
 ### 正文插图
 
 ```text
-Use $ian-xiaohei-illustrations to 为这篇文章规划 5 张正文插图，先给出配图策略，不生成图片。
+Use $ian-huajuan-illustrations to 为这篇文章规划 5 张正文插图，先给出配图策略，不生成图片。
 ```
 
 ```text
-Use $ian-xiaohei-illustrations to 把这段内容生成一张 16:9 的花卷怪诞手绘插图。
+Use $ian-huajuan-illustrations to 把这段内容生成一张 16:9 的花卷怪诞手绘插图。
 ```
 
 ### 视频素材
 
 ```text
-Use $ian-xiaohei-illustrations to 把这段口播规划成 8 个 9:16 连续场景，并列出首尾关键帧和需要拆分的素材。
+Use $ian-huajuan-illustrations to 把这段口播规划成 8 个 9:16 连续场景，并列出首尾关键帧和需要拆分的素材。
 ```
 
 ## 两种工作模式
