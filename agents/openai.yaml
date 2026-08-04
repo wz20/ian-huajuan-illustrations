@@ -1,0 +1,6 @@
+interface:
+  display_name: "Ian 花卷怪诞插画"
+  short_description: "用冷脸打工猫花卷生成怪诞正文插图、故事板和动画友好素材"
+  default_prompt: "Use $ian-xiaohei-illustrations to 把这段内容转换成花卷主演的手绘正文插图或视频关键帧。"
+policy:
+  allow_implicit_invocation: true
